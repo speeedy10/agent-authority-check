@@ -42,7 +42,7 @@ This is a static public-source preflight. These are **review observations**, not
 
 ## Run your repo
 
-FOXIFY Agent Authority Quick Check: **25 Telegram Stars** for one public GitHub repository.
+Current FOXIFY review offers and pricing are published at **https://foxify.pro/security-practice/**. This sample is evidence-format documentation, not a checkout or price receipt.
 
 **https://foxify.pro**
 

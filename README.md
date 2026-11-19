@@ -87,7 +87,7 @@ See [`AUTHORITY-CHECKLIST.md`](./AUTHORITY-CHECKLIST.md) for the manual review c
 FOXIFY also exposes remote machine-to-machine x402 preflights for autonomous agents.
 
 - FOXIFY service name: `pro.foxify/agent-commerce`
-- Service metadata version: **0.2.1**
+- Official MCP Registry listing: **pro.foxify/agent-commerce v0.2.1** (registry version is distribution metadata; read live capability from the endpoint)
 - Remote MCP transport: `https://foxify.pro/mcp`
 - x402 payment-intent endpoint: `https://x402.foxify.pro/preflight`
 - Exact action-authority endpoint: `https://foxify.pro/action-preflight`
@@ -109,32 +109,20 @@ Registry presence and valid x402 challenges prove availability/distribution only
 **Try the machine surface in ~30 seconds:** [MACHINE-QUICKSTART.md](./MACHINE-QUICKSTART.md)  
 **Guarded real x402 payment buyer example:** [examples/foxify-paid-call](./examples/foxify-paid-call)
 
-## FOXIFY Agent Authority Quick Check · 99 Telegram Stars
+## FOXIFY public-source review
 
-Want the result without running the scanner yourself?
+Want a bounded result without running the scanner yourself?
 
 See a synthetic delivery example first: **[SAMPLE-REPORT.md](./SAMPLE-REPORT.md)**
 
-FOXIFY offers a paid Quick Check for **one public GitHub repository**:
+The canonical FOXIFY web surface owns current offers, pricing, and intake. This repository does not require a Telegram account, payment credential, or private-repository access.
 
-- 99 Telegram Stars launch price
-- public GitHub repositories only
-- bounded static public-source analysis
-- no credentials
-- no private repository access
-- no active exploitation
-- evidence-first report with file/line observations
-- report remains restorable to the same Telegram account
+- Free public-repository Authority Preview: https://foxify.pro/free-agent-authority-preview/
+- Current security lanes and commercial boundaries: https://foxify.pro/security-practice/
+- Current public pricing and machine surfaces: https://foxify.pro/pricing/
+- Business, support, and security contact: **contact@foxify.pro**
 
-Start here:
-
-**Run Quick Check:** https://foxify.pro/start?src=github-readme
-
-**See a synthetic sample report:** https://foxify.pro/sample-report?src=github-readme
-
-After payment, paste the public GitHub repository URL directly into the FOXIFY chat. The same FOXIFY card moves from **Credit Ready → Processing → Report Ready**.
-
-No `audit:` prefix is required.
+Compatibility checkout or messaging transport is an adapter, not FOXIFY identity or authority. Use foxify.pro as the stable public entry point.
 
 ## FOXIFY
 
