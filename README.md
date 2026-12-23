@@ -1,5 +1,7 @@
 # Agent Authority Check
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-speeedy10-agent-authority-check-4bdf6874/badge.svg)](https://www.tensorblock.co/mcp/servers/github-speeedy10-agent-authority-check-4bdf6874)
+
 Open-source deterministic authority preflight for MCP servers and tool-using AI agents, maintained by **FOXIFY** — the operating layer between intent and consequence.
 
 FOXIFY helps humans and agents read the current situation, bind the right authority, preflight a consequential action, and verify what actually happened. Models may assist with reasoning; evidence, state, authority, and receipts own the result.
